@@ -1,0 +1,54 @@
+{
+  "seed": 2027,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "animal_definition": "first filename field before -L- or -R-",
+  "treatment_assumption": {
+    "R": "treated (provisional, unverified)",
+    "L": "control (provisional, unverified)"
+  },
+  "splits": {
+    "train": [
+      "12",
+      "11",
+      "29",
+      "17",
+      "02",
+      "09",
+      "23",
+      "26",
+      "20",
+      "19",
+      "13",
+      "24",
+      "10",
+      "47",
+      "03",
+      "22",
+      "14",
+      "15",
+      "01",
+      "05",
+      "51",
+      "21",
+      "06"
+    ],
+    "validation": [
+      "08",
+      "31",
+      "18",
+      "43",
+      "37"
+    ],
+    "test": [
+      "45",
+      "16",
+      "25",
+      "41",
+      "04"
+    ]
+  }
+}

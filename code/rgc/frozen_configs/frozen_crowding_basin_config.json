@@ -1,0 +1,19 @@
+﻿{
+    "checkpoint":  "artifacts/rgc_structured/best_loss.pt",
+    "checkpoint_epoch":  6,
+    "decoder":  {
+                    "gaussian_sigma":  3.0,
+                    "threshold_std_factor":  4.0,
+                    "minimum_peak_distance":  7,
+                    "merge_radius":  15
+                },
+    "peak_radius_statistic":  "q90 offset magnitude",
+    "image_scale_statistic":  "q75 of predicted peak basin radii",
+    "crowding_statistic":  "median predicted nearest-neighbour distance / (2 * image q75 radius)",
+    "frozen_global_spacing_reference":  1.444676753612166,
+    "selected_base_ratio":  0.9,
+    "selected_crowding_strength":  2.0,
+    "minimum_crowding_multiplier":  0.6,
+    "individual_image_GT_used_to_set_threshold":  false,
+    "test_set_used_for_selection":  false
+}

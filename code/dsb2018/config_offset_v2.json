@@ -1,0 +1,35 @@
+{
+  "seed": 2027,
+  "data_root": "data/processed",
+  "split_file": "data/splits.json",
+  "output_dir": "outputs/geocell_dsb2018_offset_v2",
+  "input_channels": 1,
+  "tile_size": 256,
+  "tile_stride": 192,
+  "feature_size": 48,
+  "max_offset": 50.0,
+  "batch_size": 4,
+  "train_crops_per_image": 8,
+  "nucleus_centered_probability": 0.7,
+  "num_workers": 4,
+  "epochs": 100,
+  "learning_rate": 0.00005,
+  "minimum_learning_rate": 0.000001,
+  "weight_decay": 0.0001,
+  "early_stopping_patience": 20,
+  "amp": true,
+  "loss_weights": {
+    "offset": 1.0,
+    "direction": 0.5,
+    "centroid": 0.5,
+    "magnitude": 0.25,
+    "outside": 0.2
+  },
+  "inference": {
+    "gaussian_sigma": 1.5,
+    "minimum_peak_distance": 3,
+    "threshold_std_factor": 2.0,
+    "minimum_foreground_magnitude": 0.25,
+    "coherence_threshold": 0.0
+  }
+}
